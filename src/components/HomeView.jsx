@@ -40,10 +40,10 @@ export default function HomeView({
                 Experience the web-slinging blockbuster on CineFlash. Book your Premium Recliners now with instant waitlist support and live seating updates.
               </p>
               <div className="hero-buttons" style={{ display: 'flex', gap: '15px' }}>
-                {shows.find(s => s.title === 'Spider Man') && (
+                {shows.find(s => s.title === 'Matti Kusthi 2') && (
                   <button
                     className="btn btn-primary"
-                    onClick={() => handleSelectShow(shows.find(s => s.title === 'Spider Man'))}
+                    onClick={() => handleSelectShow(shows.find(s => s.title === 'Matti Kusthi 2'))}
                   >
                     Book Tickets
                     <ChevronRight size={16} />
@@ -52,7 +52,7 @@ export default function HomeView({
                 <button
                   className="btn btn-secondary"
                   onClick={() => {
-                    const target = shows.find(s => s.title === 'Spider Man');
+                    const target = shows.find(s => s.title === 'Matti Kusthi 2');
                     if (target) handleSelectShow(target);
                   }}
                 >

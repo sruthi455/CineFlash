@@ -174,7 +174,7 @@ The server handles the following key endpoints:
   ```json
   {
     "id": "SHOW-101",
-    "title": "Spider Man",
+    "title": "Matti Kusthi 2",
     "seats": {
       "A1": { "status": "available", "category": "Standard" },
       "A2": { "status": "held", "userId": "USR-A9F3", "expiresAt": "2026-08-24T05:50:00.000Z" }

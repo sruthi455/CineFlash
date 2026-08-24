@@ -89,7 +89,7 @@ async function seedDatabase() {
   ];
 
   const movies = [
-    { id: 'movie-spiderman', title: 'Spider Man', type: 'movie', image: '/movies/Mati-raju.png', runtime: '2h 15m', genres: ['Action', 'Sci-Fi'], cast: 'Tom Holland, Zendaya', format: '3D' },
+    { id: 'movie-spiderman', title: 'Matti Kusthi 2', type: 'movie', image: '/movies/Mati-raju.png', runtime: '2h 15m', genres: ['Action', 'Drama'], cast: 'Vishnu Vishal, Aishwarya Lekshmi', format: '2D' },
     { id: 'movie-awarapan2', title: 'Awarapan 2', type: 'movie', image: '/movies/Awarapan2.png', runtime: '2h 30m', genres: ['Action', 'Drama', 'Romance'], cast: 'Emraan Hashmi, Shreya Saran', format: '2D' },
     { id: 'movie-hushar-pittalu', title: 'Hushar Pittalu', type: 'movie', image: '/movies/Hushar_pittalu.png', runtime: '2h 5m', genres: ['Comedy', 'Drama'], cast: 'Satya, Rahul Ramakrishna', format: '2D' },
     { id: 'movie-irumudi', title: 'Irumudi', type: 'movie', image: '/movies/IRUMUDI.png', runtime: '2h 20m', genres: ['Action', 'Thriller'], cast: 'Vikram, Nayanthara', format: '2D' },
